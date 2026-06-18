@@ -31,7 +31,7 @@ export const formatRelativeTime = (dateString) => {
 
 // Format CTC package (e.g., 12 -> "12.0 LPA")
 export const formatPackage = (value) => {
-   console.log(value);
+  //  console.log(value);
   // console.log(salary);
   if (value === undefined || value === null) return 'N/A';
   return `${parseFloat(value).toFixed(1)} LPA`;

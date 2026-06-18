@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 
 export default function PostCard({ post }) {
-   console.log('Rendering PostCard for post:', post);
+  //  console.log('Rendering PostCard for post:', post);
   const {
     _id,
     title,

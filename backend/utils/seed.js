@@ -26,7 +26,7 @@ const connectDB = async () => {
 const sampleUsers = [
   {
     name: 'Satya Narayan',
-    email: 'satya@interviewhub.com',
+    email: 'satya@interviewhub1.com',
     password: 'password123',
     role: 'admin',
     avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150',
@@ -34,7 +34,7 @@ const sampleUsers = [
   },
   {
     name: 'Neha Sharma',
-    email: 'neha@interviewhub.com',
+    email: 'neha@interviewhub1.com',
     password: 'password123',
     role: 'moderator',
     avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150',
@@ -42,7 +42,7 @@ const sampleUsers = [
   },
   {
     name: 'Aman Verma',
-    email: 'aman@gmail.com',
+    email: 'aman1@gmail.com',
     password: 'password123',
     role: 'student',
     avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150',
@@ -546,3 +546,4 @@ const seedData = async () => {
 };
 
 seedData();
+export { seedData };
